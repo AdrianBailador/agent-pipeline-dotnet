@@ -1,0 +1,13 @@
+{
+  "stryker-config": {
+    "project": "Domain.csproj",
+    "test-projects": ["tests/AgentPipelineDotnet.Tests/AgentPipelineDotnet.Tests.csproj"],
+    "mutation-level": "Complete",
+    "thresholds": {
+      "high": 90,
+      "low": 80,
+      "break": 0
+    },
+    "reporters": ["html", "progress"]
+  }
+}

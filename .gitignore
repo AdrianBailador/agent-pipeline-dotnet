@@ -1,0 +1,29 @@
+## .NET build output
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Bb]uild/
+[Oo]ut/
+
+## Rider / VS / VS Code
+.idea/
+.vs/
+*.user
+*.suo
+
+## OS
+.DS_Store
+Thumbs.db
+
+## Test results
+[Tt]est[Rr]esult*/
+*.trx
+*.coverage
+coverage*.json
+coverage*.xml
+
+## Stryker mutation testing output
+StrykerOutput/

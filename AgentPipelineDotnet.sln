@@ -1,0 +1,36 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{48BB3257-E2AD-479B-92B8-39D2CAA314F1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Domain", "src\Domain\Domain.csproj", "{0BA35E02-5946-48FC-8BC4-01E26C86D711}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{5F45D66F-1C52-47C2-B525-1B2D4247378D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AgentPipelineDotnet.Tests", "tests\AgentPipelineDotnet.Tests\AgentPipelineDotnet.Tests.csproj", "{7A36CF6C-06B9-4573-924D-7D27F19517BC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0BA35E02-5946-48FC-8BC4-01E26C86D711}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0BA35E02-5946-48FC-8BC4-01E26C86D711}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0BA35E02-5946-48FC-8BC4-01E26C86D711}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0BA35E02-5946-48FC-8BC4-01E26C86D711}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7A36CF6C-06B9-4573-924D-7D27F19517BC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7A36CF6C-06B9-4573-924D-7D27F19517BC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7A36CF6C-06B9-4573-924D-7D27F19517BC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7A36CF6C-06B9-4573-924D-7D27F19517BC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{0BA35E02-5946-48FC-8BC4-01E26C86D711} = {48BB3257-E2AD-479B-92B8-39D2CAA314F1}
+		{7A36CF6C-06B9-4573-924D-7D27F19517BC} = {5F45D66F-1C52-47C2-B525-1B2D4247378D}
+	EndGlobalSection
+EndGlobal
